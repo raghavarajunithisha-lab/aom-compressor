@@ -1,0 +1,32 @@
+{
+  "name": "aethr-compressor",
+  "version": "1.0.0",
+  "description": "Token Optimization Layer for Playwright Accessibility Object Models (AOM) targeting LLM Agents",
+  "main": "dist/compressor.js",
+  "types": "dist/compressor.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "analyze": "ts-node src/analyzer.ts",
+    "benchmark": "ts-node src/benchmark.ts"
+  },
+  "keywords": [
+    "playwright",
+    "llm",
+    "mcp",
+    "autify",
+    "aethr",
+    "accessibility",
+    "token-optimization"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "tiktoken": "^1.0.12"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
