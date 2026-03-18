@@ -4,7 +4,6 @@ A lightweight, blazing-fast semantic pruning layer designed for AI-driven browse
 
 This tool intercepts the raw Accessibility Object Model (AOM) from Playwright (via the Chrome DevTools Protocol), aggressively strips redundant layout wrappers, and outputs a highly compressed, token-optimized Semantic Tree specifically designed for Autonomous LLMs.
 
----
 
 ## 🛑 The Problem: Token Bloat in AI Navigation
 Modern Autonomous AI Agents often struggle with web navigation. Relying purely on Vision Models is expensive and slow, while parsing raw HTML DOMs is far too brittle.
@@ -25,7 +24,6 @@ This project introduces a deeply recursive pruning algorithm natively into the P
 3. **Form Preservation**: Safely preserves critical form groups (`fieldset`, named `group` elements) so the LLM doesn't lose complex structure when filling out inputs.
 4. **O(1) Map Lookup**: A highly performance-optimized `buildTree` execution using HashMaps, processing thousands of deep DOM nested elements in sub-milliseconds.
 
----
 
 ## 📊 Benchmark Results
 We developed an automated benchmarking suite using OpenAI's `tiktoken` (`cl100k_base` encoder) to measure the exact API payload savings.
@@ -52,7 +50,6 @@ When run on a complex, real-world portfolio SPA, our Node.js analyzer outputs:
 
 *Note: By reducing the input payload by ~60%+, Autonomous Testing Agents can reason exponentially faster and cost significantly less to operate at scale.*
 
----
 
 ## 🚀 Getting Started
 
@@ -74,9 +71,8 @@ npm run analyze https://news.ycombinator.com
 npm run benchmark
 ```
 
----
 
 ## 🤝 Let's Connect
-If your engineering team is actively building browser automation agents and you find this compression approach useful—or if you see architectural flaws in this implementation—I would love to connect and discuss it! 
+If your engineering team is actively building browser automation agents and you find this compression approach useful, or if you see architectural flaws in this implementation, I would love to connect and discuss it! 
 
 Please feel free to reach out with feedback or suggestions at **nithisha2207@gmail.com**.
